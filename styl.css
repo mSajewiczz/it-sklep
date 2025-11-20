@@ -1,0 +1,77 @@
+body {
+	background-color: #e0f7fa;
+}
+
+.main-container {
+	width: 95%;
+}
+
+.baner {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #00838f;
+	height: 200px;
+}
+
+.menu {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #006064;
+	padding: 15px;
+}
+
+.menu a {
+	color: white;
+	text-decoration: none;
+	font-size: 150%;
+}
+
+.bloki {
+	display: flex;
+}
+
+.blok {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	height: 350px;
+	width: 33%;
+}
+
+.stopka {
+	padding: 10px;
+	background-color: #006064;
+	color: #fff;
+	text-align: start;
+}
+
+.stopka p {
+	display: flex;
+	justify-content: end;
+}
+
+ul {
+	text-align: start;
+}
+
+button {
+	background-color: #00838f;
+	color: #fff;
+}
+
+button:hover {
+	background-color: #80deea;
+}
+
+.line {
+	height: 1px;
+	width: 100%;
+	background-color: black;
+}
+
+#message {
+	white-space: pre-line;
+    text-align: center;
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <section>
+        <section class="blok-kontakt-1"></section>
+        <section class="blok-kontakt-2">
+            <h2>Kontakt</h2>
+        </section>
+        <section class="blok-kontakt-3"></section>
+    </section>
+
+    <table>
+        <tr>
+            <td>Imię: </td>
+            <td><input id="name" type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Nazwisko: </td>
+            <td><input id="surname" type="text"></td>
+        </tr>
+
+        <tr>
+            <td>E-mail: </td>
+            <td><input id="email" type="email"></td>
+        </tr>
+
+        <tr>
+            <td>Zgłoszenie: </td>
+            <td>
+                <select name="" id="select">
+                    <option value="naprawa komputerów">naprawa komputerów</option>
+                    <option value="odzyskiwanie danych">odzyskiwanie danych</option>
+                    <option value="wirusy">wirusy</option>
+                    <option value="konfiguracja LAN">konfiguracja LAN</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td><input type="checkbox" name="" checked id="checkbox"> Wyślij kopię wiadomości</td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td><button>Czyść</button>
+                <button id="send">Wyślij</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <div class="line"></div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <p id="message"></p>
+            </td>
+        </tr>
+    </table>
+
+    <script>
+        const submitBtn = document.getElementById("send");
+
+        const checkBox = document.getElementById("checkbox");
+        const name = document.getElementById("name");
+        const surname = document.getElementById("surname");
+        const email = document.getElementById("email");
+        const select = document.getElementById("select");
+
+        const message = document.getElementById("message");
+
+        submitBtn.addEventListener("click", () => {
+            console.log(`${checkBox.value}, ${name.value}, ${surname.value}, ${email.value}, ${select.value}`);
+
+            message.textContent = `${name.value}\n${email.value.toLowerCase()}\nUsługa: ${select.value}`;
+        });
+
+    </script>
+</body>
+
+</html>
