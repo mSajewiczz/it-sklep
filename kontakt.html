@@ -52,7 +52,7 @@
 
         <tr>
             <td></td>
-            <td><button>Czyść</button>
+            <td><button id="clearBtn">Czyść</button>
                 <button id="send">Wyślij</button>
             </td>
         </tr>
@@ -81,11 +81,22 @@
 
         const message = document.getElementById("message");
 
+        const clearBtn = document.getElementById("clearBtn");
+
         submitBtn.addEventListener("click", () => {
             console.log(`${checkBox.value}, ${name.value}, ${surname.value}, ${email.value}, ${select.value}`);
 
             message.textContent = `${name.value}\n${email.value.toLowerCase()}\nUsługa: ${select.value}`;
         });
+
+        clearBtn.addEventListener("click", () => {
+            checkBox.value = "";
+            name.value = ""; 
+            surname.value = ""; 
+            email.value = ""; 
+            select.value = "naprawa komputerów";
+            checkBox.checked = false;
+        })
 
     </script>
 </body>
